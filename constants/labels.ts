@@ -1,0 +1,25 @@
+export const sections = {
+  work: "Projects",
+  experience: "Experience",
+  about: "About",
+  contact: "Contact",
+};
+export const labels = {
+  home: "Home",
+  resume: "Résumé",
+  explore: "Explore projects",
+  contact: "Get in touch",
+  projects: "Selected projects",
+  github: "GitHub",
+  repo: "GitHub repo",
+  live: "Live site",
+  details: "Project details",
+  hide: "Hide details",
+  retry: "Video unavailable · Retry",
+  about: "About me",
+  skills: "Tools I use",
+  back: "Back to top",
+  based: "Based in",
+  solved: "I’ve solved",
+  fallback: "Open video",
+};

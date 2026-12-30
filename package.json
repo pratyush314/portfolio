@@ -1,0 +1,32 @@
+{
+  "name": "pratyush-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "typecheck": "tsc --noEmit",
+    "preview": "serve out",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19",
+    "react-dom": "19"
+  },
+  "devDependencies": {
+    "@playwright/test": "1",
+    "@tailwindcss/postcss": "4",
+    "@types/node": "22",
+    "@types/react": "19",
+    "@types/react-dom": "19",
+    "postcss": "8",
+    "prettier": "^3.10.3",
+    "serve": "14",
+    "tailwindcss": "4",
+    "typescript": "5"
+  }
+}
